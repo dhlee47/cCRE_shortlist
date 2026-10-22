@@ -1,0 +1,339 @@
+rna_subclass	atac_bed	atac_bigwig	match_type	needs_review
+329 ABC NN	ABC_NN.bed	ABC_NN.bw	exact	no
+081 ACB-BST-FS D1 Gaba	ACB-BST-FS_D1_Gaba.bed	ACB-BST-FS_D1_Gaba.bw	exact	no
+147 AD Serpinb7 Glut	AD_Serpinb7_Glut.bed	AD_Serpinb7_Glut.bw	exact	no
+118 ADP-MPO Trp73 Glut	ADP-MPO_Trp73_Glut.bed	ADP-MPO_Trp73_Glut.bw	exact	no
+100 AHN Onecut3 Gaba	AHN_Onecut3_Gaba.bed	AHN_Onecut3_Gaba.bw	exact	no
+132 AHN-RCH-LHA Otp Fezf1 Glut	AHN-RCH-LHA_Otp_Fezf1_Glut.bed	AHN-RCH-LHA_Otp_Fezf1_Glut.bw	exact	no
+098 AHN-SBPV-PVHd Pdrm12 Gaba	AHN-SBPV-PVHd_Pdrm12_Gaba.bed	AHN-SBPV-PVHd_Pdrm12_Gaba.bw	exact	no
+163 APN C1ql2 Glut	APN_C1ql2_Glut.bed	APN_C1ql2_Glut.bw	exact	no
+164 APN C1ql4 Glut	APN_C1ql4_Glut.bed	APN_C1ql4_Glut.bw	exact	no
+091 ARH-PVi Six6 Dopa-Gaba	ARH-PVi_Six6_Dopa-Gaba.bed	ARH-PVi_Six6_Dopa-Gaba.bw	exact	no
+126 ARH-PVp Tbx3 Glut	ARH-PVp_Tbx3_Glut.bed	ARH-PVp_Tbx3_Glut.bw	exact	no
+317 Astro-CB NN	Astro-CB_NN.bed	Astro-CB_NN.bw	exact	no
+318 Astro-NT NN	Astro-NT_NN.bed	Astro-NT_NN.bw	exact	no
+320 Astro-OLF NN	Astro-OLF_NN.bed	Astro-OLF_NN.bw	exact	no
+319 Astro-TE NN	Astro-TE_NN.bed	Astro-TE_NN.bw	exact	no
+321 Astroependymal NN	Astroependymal_NN.bed	Astroependymal_NN.bw	exact	no
+148 AV Col27a1 Glut	AV_Col27a1_Glut.bed	AV_Col27a1_Glut.bw	exact	no
+116 AVPV-MEPO-SFO Tbr1 Glut	AVPV-MEPO-SFO_Tbr1_Glut.bed	AVPV-MEPO-SFO_Tbr1_Glut.bw	exact	no
+335 BAM NN	BAM_NN.bed	BAM_NN.bw	exact	no
+316 Bergmann NN	Bergmann_NN.bed	Bergmann_NN.bw	exact	no
+088 BST Tac2 Gaba	BST_Tac2_Gaba.bed	BST_Tac2_Gaba.bw	exact	no
+090 BST-MPN Six3 Nrgn Gaba	BST-MPN_Six3_Nrgn_Gaba.bed	BST-MPN_Six3_Nrgn_Gaba.bw	exact	no
+110 BST-po Iigp1 Glut	BST-po_Iigp1_Glut.bed	BST-po_Iigp1_Glut.bw	exact	no
+084 BST-SI-AAA Six3 Slc22a3 Gaba	BST-SI-AAA_Six3_Slc22a3_Gaba.bed	BST-SI-AAA_Six3_Slc22a3_Gaba.bw	exact	no
+016 CA1-ProS Glut	CA1-ProS_Glut.bed	CA1-ProS_Glut.bw	exact	no
+025 CA2-FC-IG Glut	CA2-FC-IG_Glut.bed	CA2-FC-IG_Glut.bw	exact	no
+017 CA3 Glut	CA3_Glut.bed	CA3_Glut.bw	exact	no
+314 CB Granule Glut	CB_Granule_Glut.bed	CB_Granule_Glut.bw	exact	no
+309 CB PLI Gly-Gaba	CB_PLI_Gly-Gaba.bed	CB_PLI_Gly-Gaba.bw	exact	no
+312 CBX MLI Cdh22 Gaba	CBX_MLI_Cdh22_Gaba.bed	CBX_MLI_Cdh22_Gaba.bw	exact	no
+311 CBX MLI Megf11 Gaba	CBX_MLI_Megf11_Gaba.bed	CBX_MLI_Megf11_Gaba.bw	exact	no
+313 CBX Purkinje Gaba	CBX_Purkinje_Gaba.bed	CBX_Purkinje_Gaba.bw	exact	no
+080 CEA-AAA-BST Six3 Sp9 Gaba	CEA-AAA-BST_Six3_Sp9_Gaba.bed	CEA-AAA-BST_Six3_Sp9_Gaba.bw	exact	no
+082 CEA-BST Ebf1 Pdyn Gaba	CEA-BST_Ebf1_Pdyn_Gaba.bed	CEA-BST_Ebf1_Pdyn_Gaba.bw	exact	no
+083 CEA-BST Rai14 Pdyn Crh Gaba	CEA-BST_Rai14_Pdyn_Crh_Gaba.bed	CEA-BST_Rai14_Pdyn_Crh_Gaba.bw	exact	no
+079 CEA-BST Six3 Cyp26b1 Gaba	CEA-BST_Six3_Cyp26b1_Gaba.bed	CEA-BST_Six3_Cyp26b1_Gaba.bw	exact	no
+325 CHOR NN	CHOR_NN.bed	CHOR_NN.bw	exact	no
+001 CLA-EPd-CTX Car3 Glut	CLA-EPd-CTX_Car3_Glut.bed	CLA-EPd-CTX_Car3_Glut.bw	exact	no
+150 CM-IAD-CL-PCN Sema5b Glut	CM-IAD-CL-PCN_Sema5b_Glut.bed	CM-IAD-CL-PCN_Sema5b_Glut.bw	exact	no
+114 COAa-PAA-MEA Barhl2 Glut	COAa-PAA-MEA_Barhl2_Glut.bed	COAa-PAA-MEA_Barhl2_Glut.bw	exact	no
+013 COAp Grxcr2 Glut	COAp_Grxcr2_Glut.bed	COAp_Grxcr2_Glut.bw	exact	no
+268 CS-PRNr-DR En1 Sox2 Gaba	CS-PRNr-DR_En1_Sox2_Gaba.bed	CS-PRNr-DR_En1_Sox2_Gaba.bw	exact	no
+263 CS-RPO Meis2 Gaba	CS-RPO_Meis2_Gaba.bed	CS-RPO_Meis2_Gaba.bw	exact	no
+031 CT SUB Glut	CT_SUB_Glut.bed	CT_SUB_Glut.bw	exact	no
+246 CU-ECU-SPVI Foxb1 Glut	CU-ECU-SPVI_Foxb1_Glut.bed	CU-ECU-SPVI_Foxb1_Glut.bw	exact	no
+182 CUN-PPN Evx2 Meis2 Glut	CUN-PPN_Evx2_Meis2_Glut.bed	CUN-PPN_Evx2_Meis2_Glut.bw	exact	no
+337 DC NN	DC_NN.bed	DC_NN.bw	exact	no
+308 DCO Il22 Gly-Gaba	DCO_Il22_Gly-Gaba.bed	DCO_Il22_Gly-Gaba.bw	exact	no
+315 DCO UBC Glut	DCO_UBC_Glut.bed	DCO_UBC_Glut.bw	exact	no
+037 DG Glut	DG_Glut.bed	DG_Glut.bw	exact	no
+038 DG-PIR Ex IMN	DG-PIR_Ex_IMN.bed	DG-PIR_Ex_IMN.bw	exact	no
+095 DMH Prdm13 Gaba	DMH_Prdm13_Gaba.bed	DMH_Prdm13_Gaba.bw	exact	no
+102 DMH-LHA Gsx1 Gaba	DMH-LHA_Gsx1_Gaba.bed	DMH-LHA_Gsx1_Gaba.bw	exact	no
+127 DMH-LHA Vgll2 Glut	DMH-LHA_Vgll2_Glut.bed	DMH-LHA_Vgll2_Glut.bw	exact	no
+252 DMX VII Tbx20 Chol	DMX_VII_Tbx20_Chol.bed	DMX_VII_Tbx20_Chol.bw	exact	no
+277 DTN-LDT-IPN Otp Pax3 Gaba	DTN-LDT-IPN_Otp_Pax3_Gaba.bed	DTN-LDT-IPN_Otp_Pax3_Gaba.bw	exact	no
+333 Endo NN	Endo_NN.bed	Endo_NN.bw	exact	no
+015 ENTmv-PA-COAp Glut	ENTmv-PA-COAp_Glut.bed	ENTmv-PA-COAp_Glut.bw	exact	no
+323 Ependymal NN	Ependymal_NN.bed	Ependymal_NN.bw	exact	no
+059 GPe-SI Sox6 Cyp26b1 Gaba	GPe-SI_Sox6_Cyp26b1_Gaba.bed	GPe-SI_Sox6_Cyp26b1_Gaba.bw	exact	no
+112 GPi Tbr1 Cngb3 Gaba-Glut	GPi_Tbr1_Cngb3_Gaba-Glut.bed	GPi_Tbr1_Cngb3_Gaba-Glut.bw	exact	no
+261 HB Calcb Chol	HB_Calcb_Chol.bed	HB_Calcb_Chol.bw	exact	no
+036 HPF CR Glut	HPF_CR_Glut.bed	HPF_CR_Glut.bw	exact	no
+142 HY Gnrh1 Glut	HY_Gnrh1_Glut.bed	HY_Gnrh1_Glut.bw	exact	no
+324 Hypendymal NN	Hypendymal_NN.bed	Hypendymal_NN.bw	exact	no
+065 IA Mgp Gaba	IA_Mgp_Gaba.bed	IA_Mgp_Gaba.bw	exact	no
+198 IC Six3 En2 Gaba	IC_Six3_En2_Gaba.bed	IC_Six3_En2_Gaba.bw	exact	no
+181 IC Tfap2d Maf Glut	IC_Tfap2d_Maf_Glut.bed	IC_Tfap2d_Maf_Glut.bw	exact	no
+159 IF-RL-CLI-PAG Foxa1 Glut	IF-RL-CLI-PAG_Foxa1_Glut.bed	IF-RL-CLI-PAG_Foxa1_Glut.bw	exact	no
+253 IO Fgl2 Glut	IO_Fgl2_Glut.bed	IO_Fgl2_Glut.bw	exact	no
+214 IPN Otp Crisp1 Gaba	IPN_Otp_Crisp1_Gaba.bed	IPN_Otp_Crisp1_Gaba.bw	exact	no
+231 IPN-LDT Vsx2 Nkx6-1 Glut	IPN-LDT_Vsx2_Nkx6-1_Glut.bed	IPN-LDT_Vsx2_Nkx6-1_Glut.bw	exact	no
+010 IT AON-TT-DP Glut	IT_AON-TT-DP_Glut.bed	IT_AON-TT-DP_Glut.bw	exact	no
+002 IT EP-CLA Glut	IT_EP-CLA_Glut.bed	IT_EP-CLA_Glut.bw	exact	no
+011 L2 IT ENT-po Glut	L2_IT_ENT-po_Glut.bed	L2_IT_ENT-po_Glut.bw	exact	no
+018 L2 IT PPP-APr Glut	L2_IT_PPP-APr_Glut.bed	L2_IT_PPP-APr_Glut.bw	exact	no
+007 L2/3 IT CTX Glut	L2-3_IT_CTX_Glut.bed	L2.3_IT_CTX_Glut.bw	exact	no
+008 L2/3 IT ENT Glut	L2-3_IT_ENT_Glut.bed	L2.3_IT_ENT_Glut.bw	exact	no
+009 L2/3 IT PIR-ENTl Glut	L2-3_IT_PIR-ENTl_Glut.bed	L2.3_IT_PIR-ENTl_Glut.bw	exact	no
+019 L2/3 IT PPP Glut	L2-3_IT_PPP_Glut.bed	L2.3_IT_PPP_Glut.bw	exact	no
+020 L2/3 IT RSP Glut	L2-3_IT_RSP_Glut.bed	L2.3_IT_RSP_Glut.bw	exact	no
+021 L4 RSP-ACA Glut	L4_RSP-ACA_Glut.bed	L4_RSP-ACA_Glut.bw	exact	no
+006 L4/5 IT CTX Glut	L4-5_IT_CTX_Glut.bed	L4.5_IT_CTX_Glut.bw	exact	no
+022 L5 ET CTX Glut	L5_ET_CTX_Glut.bed	L5_ET_CTX_Glut.bw	exact	no
+005 L5 IT CTX Glut	L5_IT_CTX_Glut.bed	L5_IT_CTX_Glut.bw	exact	no
+032 L5 NP CTX Glut	L5_NP_CTX_Glut.bed	L5_NP_CTX_Glut.bw	exact	no
+024 L5 PPP Glut	L5_PPP_Glut.bed	L5_PPP_Glut.bw	exact	no
+003 L5/6 IT TPE-ENT Glut	L5-6_IT_TPE-ENT_Glut.bed	L5.6_IT_TPE-ENT_Glut.bw	exact	no
+030 L6 CT CTX Glut	L6_CT_CTX_Glut.bed	L6_CT_CTX_Glut.bw	exact	no
+004 L6 IT CTX Glut	L6_IT_CTX_Glut.bed	L6_IT_CTX_Glut.bw	exact	no
+029 L6b CTX Glut	L6b_CTX_Glut.bed	L6b_CTX_Glut.bw	exact	no
+027 L6b EPd Glut	L6b_EPd_Glut.bed	L6b_EPd_Glut.bw	exact	no
+028 L6b/CT ENT Glut	L6b-CT_ENT_Glut.bed	L6b.CT_ENT_Glut.bw	exact	no
+014 LA-BLA-BMA-PA Glut	LA-BLA-BMA-PA_Glut.bed	LA-BLA-BMA-PA_Glut.bw	exact	no
+049 Lamp5 Gaba	Lamp5_Gaba.bed	Lamp5_Gaba.bw	exact	no
+050 Lamp5 Lhx6 Gaba	Lamp5_Lhx6_Gaba.bed	Lamp5_Lhx6_Gaba.bw	exact	no
+270 LDT-DTN Gata3 Nfix Gaba	LDT-DTN_Gata3_Nfix_Gaba.bed	LDT-DTN_Gata3_Nfix_Gaba.bw	exact	no
+221 LDT-PCG Vsx2 Lhx4 Glut	LDT-PCG_Vsx2_Lhx4_Glut.bed	LDT-PCG_Vsx2_Lhx4_Glut.bw	exact	no
+272 LDT-PCG-CS Gata3 Lhx1 Gaba	LDT-PCG-CS_Gata3_Lhx1_Gaba.bed	LDT-PCG-CS_Gata3_Lhx1_Gaba.bw	exact	no
+203 LGv-SPFp-SPFm Nkx2-2 Tcf7l2 Gaba	LGv-SPFp-SPFm_Nkx2-2_Tcf7l2_Gaba.bed	LGv-SPFp-SPFm_Nkx2-2_Tcf7l2_Gaba.bw	exact	no
+109 LGv-ZI Otx2 Gaba	LGv-ZI_Otx2_Gaba.bed	LGv-ZI_Otx2_Gaba.bw	exact	no
+146 LH Pou4f1 Sox1 Glut	LH_Pou4f1_Sox1_Glut.bed	LH_Pou4f1_Sox1_Glut.bw	exact	no
+117 LHA Barhl2 Glut	LHA_Barhl2_Glut.bed	LHA_Barhl2_Glut.bw	exact	no
+130 LHA Pmch Glut	LHA_Pmch_Glut.bed	LHA_Pmch_Glut.bw	exact	no
+131 LHA-AHN-PVH Otp Trh Glut	LHA-AHN-PVH_Otp_Trh_Glut.bed	LHA-AHN-PVH_Otp_Trh_Glut.bw	exact	no
+069 LSX Nkx2-1 Gaba	LSX_Nkx2-1_Gaba.bed	LSX_Nkx2-1_Gaba.bw	exact	no
+068 LSX Otx2 Gaba	LSX_Otx2_Gaba.bed	LSX_Otx2_Gaba.bw	exact	no
+070 LSX Prdm12 Slit2 Gaba	LSX_Prdm12_Slit2_Gaba.bed	LSX_Prdm12_Slit2_Gaba.bw	exact	no
+071 LSX Prdm12 Zeb2 Gaba	LSX_Prdm12_Zeb2_Gaba.bed	LSX_Prdm12_Zeb2_Gaba.bw	exact	no
+072 LSX Sall3 Lmo1 Gaba	LSX_Sall3_Lmo1_Gaba.bed	LSX_Sall3_Lmo1_Gaba.bw	exact	no
+067 LSX Sall3 Pax6 Gaba	LSX_Sall3_Pax6_Gaba.bed	LSX_Sall3_Pax6_Gaba.bw	exact	no
+338 Lymphoid NN	Lymphoid_NN.bed	Lymphoid_NN.bw	exact	no
+239 MARN-GRN Pyy Glut	MARN-GRN_Pyy_Glut.bed	MARN-GRN_Pyy_Glut.bw	exact	no
+156 MB-ant-ve Dmrta2 Glut	MB-ant-ve_Dmrta2_Glut.bed	MB-ant-ve_Dmrta2_Glut.bw	exact	no
+216 MB-MY Tph2 Glut-Sero	MB-MY_Tph2_Glut-Sero.bed	MB-MY_Tph2_Glut-Sero.bw	exact	no
+120 MEA Otp Foxp2 Glut	MEA_Otp_Foxp2_Glut.bed	MEA_Otp_Foxp2_Glut.bw	exact	no
+012 MEA Slc17a7 Glut	MEA_Slc17a7_Glut.bed	MEA_Slc17a7_Glut.bw	exact	no
+076 MEA-BST Lhx6 Nfib Gaba	MEA-BST_Lhx6_Nfib_Gaba.bed	MEA-BST_Lhx6_Nfib_Gaba.bw	exact	no
+075 MEA-BST Lhx6 Nr2e1 Gaba	MEA-BST_Lhx6_Nr2e1_Gaba.bed	MEA-BST_Lhx6_Nr2e1_Gaba.bw	exact	no
+074 MEA-BST Lhx6 Sp9 Gaba	MEA-BST_Lhx6_Sp9_Gaba.bed	MEA-BST_Lhx6_Sp9_Gaba.bw	exact	no
+121 MEA-BST Otp Zic2 Glut	MEA-BST_Otp_Zic2_Glut.bed	MEA-BST_Otp_Zic2_Glut.bw	exact	no
+073 MEA-BST Sox6 Gaba	MEA-BST_Sox6_Gaba.bed	MEA-BST_Sox6_Gaba.bw	exact	no
+113 MEA-COA-BMA Ccdc42 Glut	MEA-COA-BMA_Ccdc42_Glut.bed	MEA-COA-BMA_Ccdc42_Glut.bw	exact	no
+153 MG-POL-SGN Nts Glut	MG-POL-SGN_Nts_Glut.bed	MG-POL-SGN_Nts_Glut.bw	exact	no
+145 MH Tac2 Glut	MH_Tac2_Glut.bed	MH_Tac2_Glut.bw	exact	no
+334 Microglia NN	Microglia_NN.bed	Microglia_NN.bw	exact	no
+087 MPN-MPO-LPO Lhx6 Zfhx3 Gaba	MPN-MPO-LPO_Lhx6_Zfhx3_Gaba.bed	MPN-MPO-LPO_Lhx6_Zfhx3_Gaba.bw	exact	no
+124 MPN-MPO-PVpo Hmx2 Glut	MPN-MPO-PVpo_Hmx2_Glut.bed	MPN-MPO-PVpo_Hmx2_Glut.bw	exact	no
+086 MPO-ADP Lhx8 Gaba	MPO-ADP_Lhx8_Gaba.bed	MPO-ADP_Lhx8_Gaba.bw	exact	no
+166 MRN Pou3f1 C1ql4 Glut	MRN_Pou3f1_C1ql4_Glut.bed	MRN_Pou3f1_C1ql4_Glut.bw	exact	no
+194 MRN-VTN-PPN Pax5 Cdh23 Gaba	MRN-VTN-PPN_Pax5_Cdh23_Gaba.bed	MRN-VTN-PPN_Pax5_Cdh23_Gaba.bw	exact	no
+115 MS-SF Bsx Glut	MS-SF_Bsx_Glut.bed	MS-SF_Bsx_Glut.bw	exact	no
+294 MV Pax6 Gly-Gaba	MV_Pax6_Gly-Gaba.bed	MV_Pax6_Gly-Gaba.bw	exact	no
+302 MV Xdh Gly-Gaba	MV_Xdh_Gly-Gaba.bed	MV_Xdh_Gly-Gaba.bw	exact	no
+248 MV-SPIV Zic4 Neurod2 Glut	MV-SPIV_Zic4_Neurod2_Glut.bed	MV-SPIV_Zic4_Neurod2_Glut.bw	exact	no
+287 MV-SPIV-PRP Dmbx1 Gly-Gaba	MV-SPIV-PRP_Dmbx1_Gly-Gaba.bed	MV-SPIV-PRP_Dmbx1_Gly-Gaba.bw	exact	no
+285 MY Lhx1 Gly-Gaba	MY_Lhx1_Gly-Gaba.bed	MY_Lhx1_Gly-Gaba.bw	exact	no
+290 MY Prox1 Lmo7 Gly-Gaba	MY_Prox1_Lmo7_Gly-Gaba.bed	MY_Prox1_Lmo7_Gly-Gaba.bw	exact	no
+190 ND-INC Foxd2 Glut	ND-INC_Foxd2_Glut.bed	ND-INC_Foxd2_Glut.bw	exact	no
+066 NDB-SI-ant Prdm12 Gaba	NDB-SI-ant_Prdm12_Gaba.bed	NDB-SI-ant_Prdm12_Gaba.bw	exact	no
+057 NDB-SI-MA-STRv Lhx8 Gaba	NDB-SI-MA-STRv_Lhx8_Gaba.bed	NDB-SI-MA-STRv_Lhx8_Gaba.bw	exact	no
+278 NLL Gata3 Gly-Gaba	NLL_Gata3_Gly-Gaba.bed	NLL_Gata3_Gly-Gaba.bw	exact	no
+233 NLL-SOC Spp1 Glut	NLL-SOC_Spp1_Glut.bed	NLL-SOC_Spp1_Glut.bw	exact	no
+026 NLOT Rho Glut	NLOT_Rho_Glut.bed	NLOT_Rho_Glut.bw	exact	no
+034 NP PPP Glut	NP_PPP_Glut.bed	NP_PPP_Glut.bw	exact	no
+033 NP SUB Glut	NP_SUB_Glut.bed	NP_SUB_Glut.bw	exact	no
+251 NTS Dbh Glut	NTS_Dbh_Glut.bed	NTS_Dbh_Glut.bw	exact	no
+241 NTS Mbnl3 Glut	NTS_Mbnl3_Glut.bed	NTS_Mbnl3_Glut.bw	exact	no
+238 NTS Phox2b Glut	NTS_Phox2b_Glut.bed	NTS_Phox2b_Glut.bw	exact	no
+291 NTS-MDRNd Prox1 Zic1 Gly-Gaba	NTS-MDRNd_Prox1_Zic1_Gly-Gaba.bed	NTS-MDRNd_Prox1_Zic1_Gly-Gaba.bw	exact	no
+304 NTS-PARN Neurod2 Gly-Gaba	NTS-PARN_Neurod2_Gly-Gaba.bed	NTS-PARN_Neurod2_Gly-Gaba.bw	exact	no
+044 OB Dopa-Gaba	OB_Dopa-Gaba.bed	OB_Dopa-Gaba.bw	exact	no
+035 OB Eomes Ms4a15 Glut	OB_Eomes_Ms4a15_Glut.bed	OB_Eomes_Ms4a15_Glut.bw	exact	no
+039 OB Meis2 Thsd7b Gaba	OB_Meis2_Thsd7b_Gaba.bed	OB_Meis2_Thsd7b_Gaba.bw	exact	no
+040 OB Trdn Gaba	OB_Trdn_Gaba.bed	OB_Trdn_Gaba.bw	exact	no
+041 OB-in Frmd7 Gaba	OB-in_Frmd7_Gaba.bed	OB-in_Frmd7_Gaba.bw	exact	no
+043 OB-mi Frmd7 Gaba	OB-mi_Frmd7_Gaba.bed	OB-mi_Frmd7_Gaba.bw	exact	no
+042 OB-out Frmd7 Gaba	OB-out_Frmd7_Gaba.bed	OB-out_Frmd7_Gaba.bw	exact	no
+045 OB-STR-CTX Inh IMN	OB-STR-CTX_Inh_IMN.bed	OB-STR-CTX_Inh_IMN.bw	exact	no
+328 OEC NN	OEC_NN.bed	OEC_NN.bw	exact	no
+327 Oligo NN	Oligo_NN.bed	Oligo_NN.bw	exact	no
+326 OPC NN	OPC_NN.bed	OPC_NN.bw	exact	no
+060 OT D3 Folh1 Gaba	OT_D3_Folh1_Gaba.bed	OT_D3_Folh1_Gaba.bw	exact	no
+171 PAG Pou4f1 Bnc2 Glut	PAG_Pou4f1_Bnc2_Glut.bed	PAG_Pou4f1_Bnc2_Glut.bw	exact	no
+172 PAG Pou4f1 Ebf2 Glut	PAG_Pou4f1_Ebf2_Glut.bed	PAG_Pou4f1_Ebf2_Glut.bw	exact	no
+173 PAG Pou4f2 Glut	PAG_Pou4f2_Glut.bed	PAG_Pou4f2_Glut.bw	exact	no
+174 PAG Pou4f2 Mesi2 Glut	PAG_Pou4f2_Mesi2_Glut.bed	PAG_Pou4f2_Mesi2_Glut.bw	exact	no
+161 PAG Pou4f3 Glut	PAG_Pou4f3_Glut.bed	PAG_Pou4f3_Glut.bw	exact	no
+189 PAG Ucn Glut	PAG_Ucn_Glut.bed	PAG_Ucn_Glut.bw	exact	no
+165 PAG-MRN Pou3f1 Glut	PAG-MRN_Pou3f1_Glut.bed	PAG-MRN_Pou3f1_Glut.bw	exact	no
+170 PAG-MRN Tfap2b Glut	PAG-MRN_Tfap2b_Glut.bed	PAG-MRN_Tfap2b_Glut.bw	exact	no
+199 PAG-MRN-RN Foxa2 Gaba	PAG-MRN-RN_Foxa2_Gaba.bed	PAG-MRN-RN_Foxa2_Gaba.bw	exact	no
+200 PAG-ND-PCG Onecut1 Gaba	PAG-ND-PCG_Onecut1_Gaba.bed	PAG-ND-PCG_Onecut1_Gaba.bw	exact	no
+196 PAG-PPN Pax5 Sox21 Gaba	PAG-PPN_Pax5_Sox21_Gaba.bed	PAG-PPN_Pax5_Sox21_Gaba.bw	exact	no
+201 PAG-RN Nkx2-2 Otx1 Gaba	PAG-RN_Nkx2-2_Otx1_Gaba.bed	PAG-RN_Nkx2-2_Otx1_Gaba.bw	exact	no
+160 PAG-SC Neurod2 Meis2 Glut	PAG-SC_Neurod2_Meis2_Glut.bed	PAG-SC_Neurod2_Meis2_Glut.bw	exact	no
+169 PAG-SC Pou4f1 Zic1 Glut	PAG-SC_Pou4f1_Zic1_Glut.bed	PAG-SC_Pou4f1_Zic1_Glut.bw	exact	no
+058 PAL-STR Gaba-Chol	PAL-STR_Gaba-Chol.bed	PAL-STR_Gaba-Chol.bw	exact	no
+300 PARN-MDRNd-NTS Gbx2 Gly-Gaba	PARN-MDRNd-NTS_Gbx2_Gly-Gaba.bed	PARN-MDRNd-NTS_Gbx2_Gly-Gaba.bw	exact	no
+293 PAS-MV Ebf2 Gly-Gaba	PAS-MV_Ebf2_Gly-Gaba.bed	PAS-MV_Ebf2_Gly-Gaba.bw	exact	no
+222 PB Evx2 Glut	PB_Evx2_Glut.bed	PB_Evx2_Glut.bw	exact	no
+217 PB Lmx1a Glut	PB_Lmx1a_Glut.bed	PB_Lmx1a_Glut.bw	exact	no
+265 PB Sst Gly-Gaba	PB_Sst_Gly-Gaba.bed	PB_Sst_Gly-Gaba.bw	exact	no
+183 PBG Mtnr1a Glut-Chol	PBG_Mtnr1a_Glut-Chol.bed	PBG_Mtnr1a_Glut-Chol.bw	exact	no
+224 PCG-PRNr Vsx2 Nkx6-1 Glut	PCG-PRNr_Vsx2_Nkx6-1_Glut.bed	PCG-PRNr_Vsx2_Nkx6-1_Glut.bw	exact	no
+273 PDTg-PCG Pax6 Gaba	PDTg-PCG_Pax6_Gaba.bed	PDTg-PCG_Pax6_Gaba.bw	exact	no
+331 Peri NN	Peri_NN.bed	Peri_NN.bw	exact	no
+154 PF Fzd5 Glut	PF_Fzd5_Glut.bed	PF_Fzd5_Glut.bw	exact	no
+235 PG-TRN-LRN Fat2 Glut	PG-TRN-LRN_Fat2_Glut.bed	PG-TRN-LRN_Fat2_Glut.bw	exact	no
+138 PH Pitx2 Glut	PH_Pitx2_Glut.bed	PH_Pitx2_Glut.bw	exact	no
+137 PH-an Pitx2 Glut	PH-an_Pitx2_Glut.bed	PH-an_Pitx2_Glut.bw	exact	no
+134 PH-ant-LHA Otp Bsx Glut	PH-ant-LHA_Otp_Bsx_Glut.bed	PH-ant-LHA_Otp_Bsx_Glut.bw	exact	no
+139 PH-LHA Foxb1 Glut	PH-LHA_Foxb1_Glut.bed	PH-LHA_Foxb1_Glut.bw	exact	no
+141 PH-SUM Foxa1 Glut	PH-SUM_Foxa1_Glut.bed	PH-SUM_Foxa1_Glut.bw	exact	no
+262 Pineal Crx Glut	Pineal_Crx_Glut.bed	Pineal_Crx_Glut.bw	exact	no
+136 PMv-TMv Pitx2 Glut	PMv-TMv_Pitx2_Glut.bed	PMv-TMv_Pitx2_Glut.bw	exact	no
+281 POR Gata3 Gly-Gaba	POR_Gata3_Gly-Gaba.bed	POR_Gata3_Gly-Gaba.bw	exact	no
+282 POR Spp1 Gly-Gaba	POR_Spp1_Gly-Gaba.bed	POR_Spp1_Gly-Gaba.bw	exact	no
+192 PPN-CUN-PCG Otp En1 Gaba	PPN-CUN-PCG_Otp_En1_Gaba.bed	PPN-CUN-PCG_Otp_En1_Gaba.bw	exact	no
+286 PPY-PGRNl Vip Glyc-Gaba	PPY-PGRNl_Vip_Glyc-Gaba.bed	PPY-PGRNl_Vip_Glyc-Gaba.bw	exact	no
+155 PRC-PAG Pax6 Glut	PRC-PAG_Pax6_Glut.bed	PRC-PAG_Pax6_Glut.bw	exact	no
+167 PRC-PAG Tcf7l2 Irx2 Glut	PRC-PAG_Tcf7l2_Irx2_Glut.bed	PRC-PAG_Tcf7l2_Irx2_Glut.bw	exact	no
+264 PRNc Otp Gly-Gaba	PRNc_Otp_Gly-Gaba.bed	PRNc_Otp_Gly-Gaba.bw	exact	no
+230 PRNr Otp Nfib Glut	PRNr_Otp_Nfib_Glut.bed	PRNr_Otp_Nfib_Glut.bw	exact	no
+298 PRP Gata3 Slc6a5 Gly-Gaba	PRP_Gata3_Slc6a5_Gly-Gaba.bed	PRP_Gata3_Slc6a5_Gly-Gaba.bw	exact	no
+283 PRP Otp Gly-Gaba	PRP_Otp_Gly-Gaba.bed	PRP_Otp_Gly-Gaba.bw	exact	no
+210 PRT Mecom Gaba	PRT_Mecom_Gaba.bed	PRT_Mecom_Gaba.bw	exact	no
+202 PRT Tcf7l2 Gaba	PRT_Tcf7l2_Gaba.bed	PRT_Tcf7l2_Gaba.bw	exact	no
+228 PSV Pvalb Lhx2 Glut	PSV_Pvalb_Lhx2_Glut.bed	PSV_Pvalb_Lhx2_Glut.bw	exact	no
+051 Pvalb chandelier Gaba	Pvalb_chandelier_Gaba.bed	Pvalb_chandelier_Gaba.bw	exact	no
+052 Pvalb Gaba	Pvalb_Gaba.bed	Pvalb_Gaba.bw	exact	no
+133 PVH-SO-PVa Otp Glut	PVH-SO-PVa_Otp_Glut.bed	PVH-SO-PVa_Otp_Glut.bw	exact	no
+097 PVHd-SBPV Six3 Prox1 Gaba	PVHd-SBPV_Six3_Prox1_Gaba.bed	PVHd-SBPV_Six3_Prox1_Gaba.bw	exact	no
+106 PVpo-VMPO-MPN Hmx2 Gaba	PVpo-VMPO-MPN_Hmx2_Gaba.bed	PVpo-VMPO-MPN_Hmx2_Gaba.bw	exact	no
+089 PVR Six3 Sox3 Gaba	PVR_Six3_Sox3_Gaba.bed	PVR_Six3_Sox3_Gaba.bw	exact	no
+149 PVT-PT Ntrk1 Glut	PVT-PT_Ntrk1_Glut.bed	PVT-PT_Ntrk1_Glut.bw	exact	no
+152 RE-Xi Nox4 Glut	RE-Xi_Nox4_Glut.bed	RE-Xi_Nox4_Glut.bw	exact	no
+048 RHP-COA Ndnf Gaba	RHP-COA_Ndnf_Gaba.bed	RHP-COA_Ndnf_Gaba.bw	exact	no
+157 RN Spp1 Glut	RN_Spp1_Glut.bed	RN_Spp1_Glut.bw	exact	no
+296 RPA Pax6 Hoxb5 Gly-Gaba	RPA_Pax6_Hoxb5_Gly-Gaba.bed	RPA_Pax6_Hoxb5_Gly-Gaba.bw	exact	no
+093 RT-ZI Gnb3 Gaba	RT-ZI_Gnb3_Gaba.bed	RT-ZI_Gnb3_Gaba.bw	exact	no
+099 SBPV-PVa Six6 Satb2 Gaba	SBPV-PVa_Six6_Satb2_Gaba.bed	SBPV-PVa_Six6_Satb2_Gaba.bw	exact	no
+175 SC Bnc2 Glut	SC_Bnc2_Glut.bed	SC_Bnc2_Glut.bw	exact	no
+208 SC Lef1 Otx2 Gaba	SC_Lef1_Otx2_Gaba.bed	SC_Lef1_Otx2_Gaba.bw	exact	no
+204 SC Otx2 Gcnt4 Gaba	SC_Otx2_Gcnt4_Gaba.bed	SC_Otx2_Gcnt4_Gaba.bw	exact	no
+211 SC Tnnt1 Gli3 Gaba	SC_Tnnt1_Gli3_Gaba.bed	SC_Tnnt1_Gli3_Gaba.bw	exact	no
+205 SC-PAG Lef1 Emx2 Gaba	SC-PAG_Lef1_Emx2_Gaba.bed	SC-PAG_Lef1_Emx2_Gaba.bw	exact	no
+179 SCdg-PAG Tfap2b Glut	SCdg-PAG_Tfap2b_Glut.bed	SCdg-PAG_Tfap2b_Glut.bw	exact	no
+094 SCH Six6 Cdc14a Gaba	SCH_Six6_Cdc14a_Gaba.bed	SCH_Six6_Cdc14a_Gaba.bw	exact	no
+176 SCig Foxb1 Glut	SCig_Foxb1_Glut.bed	SCig_Foxb1_Glut.bw	exact	no
+178 SCig Foxb1 Otx2 Glut	SCig_Foxb1_Otx2_Glut.bed	SCig_Foxb1_Otx2_Glut.bw	exact	no
+185 SCig Tfap2b Chrnb3 Glut	SCig_Tfap2b_Chrnb3_Glut.bed	SCig_Tfap2b_Chrnb3_Glut.bw	exact	no
+177 SCig-an-PPT Foxb1 Glut	SCig-an-PPT_Foxb1_Glut.bed	SCig-an-PPT_Foxb1_Glut.bw	exact	no
+180 SCiw Pitx2 Glut	SCiw_Pitx2_Glut.bed	SCiw_Pitx2_Glut.bw	exact	no
+206 SCm-PAG Cdh23 Gaba	SCm-PAG_Cdh23_Gaba.bed	SCm-PAG_Cdh23_Gaba.bw	exact	no
+186 SCop Pou4f2 Neurod2 Glut	SCop_Pou4f2_Neurod2_Glut.bed	SCop_Pou4f2_Neurod2_Glut.bw	exact	no
+188 SCop Sln Glut	SCop_Sln_Glut.bed	SCop_Sln_Glut.bw	exact	no
+207 SCs Dmbx1 Gaba	SCs_Dmbx1_Gaba.bed	SCs_Dmbx1_Gaba.bw	exact	no
+212 SCs Lef1 Gli3 Gaba	SCs_Lef1_Gli3_Gaba.bed	SCs_Lef1_Gli3_Gaba.bw	exact	no
+209 SCs Pax7 Nfia Gaba	SCs_Pax7_Nfia_Gaba.bed	SCs_Pax7_Nfia_Gaba.bw	exact	no
+213 SCsg Gabrr2 Gaba	SCsg_Gabrr2_Gaba.bed	SCsg_Gabrr2_Gaba.bw	exact	no
+187 SCsg Pde5a Glut	SCsg_Pde5a_Glut.bed	SCsg_Pde5a_Glut.bw	exact	no
+078 SI-MA-ACB Ebf1 Bnc2 Gaba	SI-MA-ACB_Ebf1_Bnc2_Gaba.bed	SI-MA-ACB_Ebf1_Bnc2_Gaba.bw	exact	no
+119 SI-MA-LPO-LHA Skor1 Glut	SI-MA-LPO-LHA_Skor1_Glut.bed	SI-MA-LPO-LHA_Skor1_Glut.bw	exact	no
+085 SI-MPO-LPO Lhx8 Gaba	SI-MPO-LPO_Lhx8_Gaba.bed	SI-MPO-LPO_Lhx8_Gaba.bw	exact	no
+332 SMC NN	SMC_NN.bed	SMC_NN.bw	exact	no
+215 SNc-VTA-RAmb Foxa1 Dopa	SNc-VTA-RAmb_Foxa1_Dopa.bed	SNc-VTA-RAmb_Foxa1_Dopa.bw	exact	no
+047 Sncg Gaba	Sncg_Gaba.bed	Sncg_Gaba.bw	exact	no
+197 SNr Six3 Gaba	SNr_Six3_Gaba.bed	SNr_Six3_Gaba.bw	exact	no
+195 SNr-VTA Pax5 Npas1 Gaba	SNr-VTA_Pax5_Npas1_Gaba.bed	SNr-VTA_Pax5_Npas1_Gaba.bw	exact	no
+168 SPA-SPFm-SPFp-POL-PIL-PoT Sp9 Glut	SPA-SPFm-SPFp-POL-PIL-PoT_Sp9_Glut.bed	SPA-SPFm-SPFp-POL-PIL-PoT_Sp9_Glut.bw	exact	no
+306 SPVI-SPVC Sall3 Lhx1 Gly-Gaba	SPVI-SPVC_Sall3_Lhx1_Gly-Gaba.bed	SPVI-SPVC_Sall3_Lhx1_Gly-Gaba.bw	exact	no
+305 SPVI-SPVC Sall3 Nfib Gly-Gaba	SPVI-SPVC_Sall3_Nfib_Gly-Gaba.bed	SPVI-SPVC_Sall3_Nfib_Gly-Gaba.bw	exact	no
+245 SPVI-SPVC Tlx3 Ebf3 Glut	SPVI-SPVC_Tlx3_Ebf3_Glut.bed	SPVI-SPVC_Tlx3_Ebf3_Glut.bw	exact	no
+255 SPVO Mafa Meis2 Glut	SPVO_Mafa_Meis2_Glut.bed	SPVO_Mafa_Meis2_Glut.bw	exact	no
+056 Sst Chodl Gaba	Sst_Chodl_Gaba.bed	Sst_Chodl_Gaba.bw	exact	no
+053 Sst Gaba	Sst_Gaba.bed	Sst_Gaba.bw	exact	no
+135 STN-PSTN Pitx2 Glut	STN-PSTN_Pitx2_Glut.bed	STN-PSTN_Pitx2_Glut.bw	exact	no
+061 STR D1 Gaba	STR_D1_Gaba.bed	STR_D1_Gaba.bw	exact	no
+063 STR D1 Sema5a Gaba	STR_D1_Sema5a_Gaba.bed	STR_D1_Sema5a_Gaba.bw	exact	no
+062 STR D2 Gaba	STR_D2_Gaba.bed	STR_D2_Gaba.bw	exact	no
+055 STR Lhx8 Gaba	STR_Lhx8_Gaba.bed	STR_Lhx8_Gaba.bw	exact	no
+054 STR Prox1 Lhx6 Gaba	STR_Prox1_Lhx6_Gaba.bed	STR_Prox1_Lhx6_Gaba.bw	exact	no
+064 STR-PAL Chst9 Gaba	STR-PAL_Chst9_Gaba.bed	STR-PAL_Chst9_Gaba.bw	exact	no
+023 SUB-ProS Glut	SUB-ProS_Glut.bed	SUB-ProS_Glut.bw	exact	no
+322 Tanycyte NN	Tanycyte_NN.bed	Tanycyte_NN.bw	exact	no
+151 TH Prkcd Grin2c Glut	TH_Prkcd_Grin2c_Glut.bed	TH_Prkcd_Grin2c_Glut.bw	exact	no
+111 TRS-BAC Sln Glut	TRS-BAC_Sln_Glut.bed	TRS-BAC_Sln_Glut.bw	exact	no
+104 TU-ARH Otp Six6 Gaba	TU-ARH_Otp_Six6_Gaba.bed	TU-ARH_Otp_Six6_Gaba.bw	exact	no
+254 VCO Mafa Meis2 Glut	VCO_Mafa_Meis2_Glut.bed	VCO_Mafa_Meis2_Glut.bw	exact	no
+046 Vip Gaba	Vip_Gaba.bed	Vip_Gaba.bw	exact	no
+330 VLMC NN	VLMC_NN.bed	VLMC_NN.bw	exact	no
+128 VMH Fezf1 Glut	VMH_Fezf1_Glut.bed	VMH_Fezf1_Glut.bw	exact	no
+129 VMH Nr5a1 Glut	VMH_Nr5a1_Glut.bed	VMH_Nr5a1_Glut.bw	exact	no
+101 ZI Pax6 Gaba	ZI_Pax6_Gaba.bed	ZI_Pax6_Gaba.bw	exact	no
+108 ARH-PVp Tbx3 Gaba			none	no
+223 B-PB Nr4a2 Glut			none	no
+295 CBN Dmbx1 Gaba			none	no
+250 CBN Neurod2 Pvalb Glut			none	no
+310 CBX Golgi Gly-Gaba			none	no
+077 CEA-BST Gal Avp Gaba			none	no
+267 CS-PRNr-PCG Tmem163 Otp Gaba			none	no
+297 CU-ECU Pax2 Gly-Gaba			none	no
+162 CUN Evx2 Lhx2 Glut			none	no
+107 DMH Hmx2 Gaba			none	no
+125 DMH Hmx2 Glut			none	no
+123 DMH Nkx2-4 Glut			none	no
+284 GRN-IRN-MDRNd Ikzf1 Gly-Gaba			none	no
+303 IRN Dmbx1 Pax2 Gly-Gaba			none	no
+236 IRN Vip Glut			none	no
+269 LDT Fgf7 Gaba			none	no
+232 LDT Vsx2 Nkx6-1 Nfib Glut			none	no
+276 LDT-PCG St18 Gaba			none	no
+122 LHA-MEA Otp Glut			none	no
+299 MARN-PPY Ngfr Gly-Gaba			none	no
+288 MDRN Hoxb5 Ebf2 Gly-Gaba			none	no
+259 MDRNd Bves Glut			none	no
+289 MDRNd Prox1 Pax6 Gly-Gaba			none	no
+260 MDRNv Crp Glut			none	no
+240 MDRNv Lhx4 Qrfprl Glut			none	no
+234 MEV Ppp1r1c Glut			none	no
+144 MM Foxb1 Glut			none	no
+143 MM-ant Foxb1 Glut			none	no
+336 Monocytes NN			none	no
+158 MRN-PAG Nkx6-1 Glut			none	no
+193 MRN-PPN-CUN Pax8 Gaba			none	no
+292 MV Nkx6-1 Gly-Gaba			none	no
+301 MV Nr4a2 Gly-Gaba			none	no
+247 MV-SPIV Phox2b Ebf3 Lbx1 Glut			none	no
+244 MV-SPIV Slc6a2 Glut			none	no
+271 NI-RPO Gata3 Nr4a2 Gaba			none	no
+280 NLL-po Pax7 Gaba			none	no
+249 NTS Aldh1a2 Glut			none	no
+184 PAG Tcf24 Glut			none	no
+191 PAG-MRN Rln3 Gaba			none	no
+220 PB Pax5 Glut			none	no
+229 PB-NTS Phox2b Ebf3 Lmx1b Glut			none	no
+227 PB-PSV Phox2b Glut			none	no
+219 PB-SUT Tlx3 Lhx2 Glut			none	no
+275 PDTg Otp Olig3 Gaba			none	no
+274 PDTg Otp Shroom3 Gaba			none	no
+243 PGRN-PARN-MDRN Hoxb5 Glut			none	no
+242 PGRNd Dmbx1 Glut			none	no
+140 PMd-LHA Foxb1 Glut			none	no
+266 PRNc Prox1 Brs3 Gly-Gaba			none	no
+225 PRNc-NI-SG-RPO Vsx2 Nr4a2 Glut			none	no
+226 PRNc-PARN Tlx1 Glut			none	no
+237 PRP-NI-PRNc-GRN Otp Glut			none	no
+218 PSV Lmx1a Trpv6 Glut			none	no
+279 PSV Pax2 Gly-Gaba			none	no
+096 PVHd Gsc Gaba			none	no
+103 PVHd-DMH Lhx6 Gaba			none	no
+307 RO-RPA Pkd2l1 Gaba			none	no
+257 SPVC Ccdc172 Glut			none	no
+256 SPVC Mafa Glut			none	no
+258 SPVC Nmu Glut			none	no
+105 TMd-DMH Foxd2 Gaba			none	no
+092 TMv-PMv Tbx3 Hist-Gaba			none	no

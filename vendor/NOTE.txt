@@ -1,0 +1,4 @@
+# vendored subset of AllenInstitute/PeakRankR @ python-package branch.
+# Only rank.py + _utils.py are vendored: the other modules require pyBigWig,
+# which has no Windows build. rank.py needs only numpy + pandas, so the
+# ranking below is THEIR code, unmodified.

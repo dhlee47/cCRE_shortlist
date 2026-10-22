@@ -1,0 +1,41 @@
+# environments and build junk
+.venv/
+node_modules/
+package-lock.json
+__pycache__/
+*.pyc
+logs/
+runs/
+
+# ---------------------------------------------------------------------------
+# Large downloaded or derived data, ~2.4 GB, all regenerable from scripts/.
+# See SPEC.md section 3 and BUILD_SPEC_v2.md section 5 for sources and
+# rebuild commands.
+#
+# NOTE: a '#' only starts a comment at the START of a line in .gitignore.
+# Never put a trailing comment after a pattern -- it becomes part of the
+# pattern and silently matches nothing.
+# ---------------------------------------------------------------------------
+
+# transient ABC Atlas matrices and cell metadata
+data/cache/
+
+# 275 CATlas subclass BED files (1.06 GB) and the consolidated index (265 MB)
+data/atac/cCREs/
+data/atac/ccre_index.npz
+
+# derived per-subclass expression (58 MB) and ENCODE tissue TPM (6 MB)
+data/expression/
+data/encode_tissue_tpm.h5
+
+# 16 ENCODE tissue H3K27ac peak files, 73 MB
+data/h3k27ac/
+
+# paper supplement, includes a 107 MB PDF
+data/benchmark/striatum_supp/
+data/benchmark/striatum_supp.zip
+data/benchmark/*.bin
+
+# Kept deliberately: data/deck/ (slide deck + figures), data/taxonomy/,
+# data/encode_panel.tsv, data/subclass_mapping.tsv, data/encode_coverage.json,
+# data/benchmark/allen_mouse_enhancers.tsv, data/benchmark/peakrankr_*.tsv

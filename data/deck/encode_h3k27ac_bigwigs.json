@@ -1,0 +1,130 @@
+{
+ "bone marrow": {
+  "category": "periphery",
+  "experiment": "ENCSR000CCL",
+  "file": "ENCFF692OFZ",
+  "output_type": "fold change over control",
+  "url": "https://www.encodeproject.org/files/ENCFF692OFZ/@@download/ENCFF692OFZ.bigWig",
+  "size_mb": 321.3
+ },
+ "brown adipose tissue": {
+  "category": "periphery",
+  "experiment": "ENCSR000CEZ",
+  "file": "ENCFF012PBY",
+  "output_type": "fold change over control",
+  "url": "https://www.encodeproject.org/files/ENCFF012PBY/@@download/ENCFF012PBY.bigWig",
+  "size_mb": 414.0
+ },
+ "cerebellum": {
+  "category": "brain",
+  "experiment": "ENCSR000CDC",
+  "file": "ENCFF234IJR",
+  "output_type": "fold change over control",
+  "url": "https://www.encodeproject.org/files/ENCFF234IJR/@@download/ENCFF234IJR.bigWig",
+  "size_mb": 342.2
+ },
+ "cortical plate": {
+  "category": "brain",
+  "experiment": "ENCSR000CDD",
+  "file": "ENCFF619CVT",
+  "output_type": "fold change over control",
+  "url": "https://www.encodeproject.org/files/ENCFF619CVT/@@download/ENCFF619CVT.bigWig",
+  "size_mb": 331.5
+ },
+ "gastrocnemius": {
+  "category": "periphery",
+  "experiment": "ENCSR714ZJT",
+  "file": "ENCFF788SLF",
+  "output_type": "fold change over control",
+  "url": "https://www.encodeproject.org/files/ENCFF788SLF/@@download/ENCFF788SLF.bigWig",
+  "size_mb": 1003.5
+ },
+ "heart": {
+  "category": "periphery",
+  "experiment": "ENCSR000CDF",
+  "file": "ENCFF691YDA",
+  "output_type": "fold change over control",
+  "url": "https://www.encodeproject.org/files/ENCFF691YDA/@@download/ENCFF691YDA.bigWig",
+  "size_mb": 355.3
+ },
+ "kidney": {
+  "category": "periphery",
+  "experiment": "ENCSR000CDG",
+  "file": "ENCFF188DKO",
+  "output_type": "fold change over control",
+  "url": "https://www.encodeproject.org/files/ENCFF188DKO/@@download/ENCFF188DKO.bigWig",
+  "size_mb": 353.6
+ },
+ "layer of hippocampus": {
+  "category": "brain",
+  "experiment": "ENCSR527FRO",
+  "file": "ENCFF514TQM",
+  "output_type": "fold change over control",
+  "url": "https://www.encodeproject.org/files/ENCFF514TQM/@@download/ENCFF514TQM.bigWig",
+  "size_mb": 1259.2
+ },
+ "left cerebral cortex": {
+  "category": "brain",
+  "experiment": "ENCSR491RBV",
+  "file": "ENCFF396TEL",
+  "output_type": "fold change over control",
+  "url": "https://www.encodeproject.org/files/ENCFF396TEL/@@download/ENCFF396TEL.bigWig",
+  "size_mb": 1272.8
+ },
+ "liver": {
+  "category": "periphery",
+  "experiment": "ENCSR000CDH",
+  "file": "ENCFF632VNQ",
+  "output_type": "fold change over control",
+  "url": "https://www.encodeproject.org/files/ENCFF632VNQ/@@download/ENCFF632VNQ.bigWig",
+  "size_mb": 319.0
+ },
+ "olfactory bulb": {
+  "category": "brain",
+  "experiment": "ENCSR000CCE",
+  "file": "ENCFF669DNL",
+  "output_type": "fold change over control",
+  "url": "https://www.encodeproject.org/files/ENCFF669DNL/@@download/ENCFF669DNL.bigWig",
+  "size_mb": 386.7
+ },
+ "placenta": {
+  "category": "periphery",
+  "experiment": "ENCSR000CDO",
+  "file": "ENCFF924IWW",
+  "output_type": "fold change over control",
+  "url": "https://www.encodeproject.org/files/ENCFF924IWW/@@download/ENCFF924IWW.bigWig",
+  "size_mb": 390.7
+ },
+ "small intestine": {
+  "category": "periphery",
+  "experiment": "ENCSR000CCQ",
+  "file": "ENCFF212SMS",
+  "output_type": "fold change over control",
+  "url": "https://www.encodeproject.org/files/ENCFF212SMS/@@download/ENCFF212SMS.bigWig",
+  "size_mb": 433.5
+ },
+ "spleen": {
+  "category": "periphery",
+  "experiment": "ENCSR000CDJ",
+  "file": "ENCFF470WIY",
+  "output_type": "fold change over control",
+  "url": "https://www.encodeproject.org/files/ENCFF470WIY/@@download/ENCFF470WIY.bigWig",
+  "size_mb": 405.1
+ },
+ "testis": {
+  "category": "periphery",
+  "experiment": "ENCSR000CCU",
+  "file": "ENCFF572JFH",
+  "output_type": "fold change over control",
+  "url": "https://www.encodeproject.org/files/ENCFF572JFH/@@download/ENCFF572JFH.bigWig",
+  "size_mb": 255.4
+ },
+ "thymus": {
+  "category": "periphery",
+  "experiment": "ENCSR000CCH",
+  "file": "ENCFF354DWX",
+  "output_type": "fold change over control",
+  "url": "https://www.encodeproject.org/files/ENCFF354DWX/@@download/ENCFF354DWX.bigWig",
+  "size_mb": 498.0
+ }
+}

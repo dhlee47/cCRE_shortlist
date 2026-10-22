@@ -1,0 +1,100 @@
+{
+ "gene": "Glp1r",
+ "chrom": "chr17",
+ "window": [
+  30401866,
+  31436510
+ ],
+ "n_candidates": 136,
+ "targets": [
+  "071 LSX Prdm12 Zeb2 Gaba",
+  "235 PG-TRN-LRN Fat2 Glut",
+  "102 DMH-LHA Gsx1 Gaba"
+ ],
+ "tau": 0.9417190175601998,
+ "celltype_rows": [
+  {
+   "subclass": "307 RO-RPA Pkd2l1 Gaba",
+   "mean": 7.517775058746338,
+   "frac": 0.9330357313156128,
+   "enrich": 5.060877881620622,
+   "n": 448,
+   "covered": false
+  },
+  {
+   "subclass": "071 LSX Prdm12 Zeb2 Gaba",
+   "mean": 4.970397472381592,
+   "frac": 0.5966590642929077,
+   "enrich": 4.4736070393121015,
+   "n": 6585,
+   "covered": true
+  },
+  {
+   "subclass": "284 GRN-IRN-MDRNd Ikzf1 Gly-Gaba",
+   "mean": 4.178102016448975,
+   "frac": 0.6158536672592163,
+   "enrich": 4.228479079368224,
+   "n": 164,
+   "covered": false
+  },
+  {
+   "subclass": "235 PG-TRN-LRN Fat2 Glut",
+   "mean": 3.699120044708252,
+   "frac": 0.5950115919113159,
+   "enrich": 4.057173492713818,
+   "n": 3889,
+   "covered": true
+  },
+  {
+   "subclass": "102 DMH-LHA Gsx1 Gaba",
+   "mean": 3.225644111633301,
+   "frac": 0.4375178813934326,
+   "enrich": 3.8651419829043823,
+   "n": 3497,
+   "covered": true
+  },
+  {
+   "subclass": "270 LDT-DTN Gata3 Nfix Gaba",
+   "mean": 3.2161669731140137,
+   "frac": 0.44749999046325684,
+   "enrich": 3.8610248438143433,
+   "n": 800,
+   "covered": true
+  },
+  {
+   "subclass": "251 NTS Dbh Glut",
+   "mean": 3.2047953605651855,
+   "frac": 0.4185507297515869,
+   "enrich": 3.8560691336514044,
+   "n": 1725,
+   "covered": true
+  },
+  {
+   "subclass": "227 PB-PSV Phox2b Glut",
+   "mean": 2.8034005165100098,
+   "frac": 0.44915252923965454,
+   "enrich": 3.6692517953713257,
+   "n": 118,
+   "covered": false
+  },
+  {
+   "subclass": "070 LSX Prdm12 Slit2 Gaba",
+   "mean": 2.6374709606170654,
+   "frac": 0.3472471237182617,
+   "enrich": 3.584351854202443,
+   "n": 7810,
+   "covered": true
+  },
+  {
+   "subclass": "278 NLL Gata3 Gly-Gaba",
+   "mean": 2.5946223735809326,
+   "frac": 0.3636363744735718,
+   "enrich": 3.561591300438072,
+   "n": 209,
+   "covered": true
+  }
+ ],
+ "notes": [
+  "no chromatin data for top-ranked: 307 RO-RPA Pkd2l1 Gaba, 284 GRN-IRN-MDRNd Ikzf1 Gly-Gaba (uncoverable; skipped)"
+ ]
+}
