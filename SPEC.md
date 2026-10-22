@@ -1,9 +1,13 @@
 # cCRE Candidate Finder for Cell-Type-Selective AAV Enhancers
 
-**Version:** 0.2
-**Date:** 2026-10-16
-**Status:** phase 0 complete, pipeline implemented and running
-**Architecture:** cell-type-first. Coded stages with an agent interface layer. See 6.1.
+**Version:** 0.3
+**Date:** 2026-10-22
+**Status:** implemented and benchmarked against validated Allen enhancer AAVs
+**Architecture:** cell-type-first, ranked on quantitative target-vs-background accessibility.
+
+> This document is the **design history**: every measurement, and why each decision was made
+> or reversed. For a self-contained build spec aimed at a clean reimplementation, see
+> `BUILD_SPEC_v2.md`.
 
 ---
 
@@ -18,7 +22,10 @@ Three steps, in this order:
    RNA data.
 2. **Find its cCREs.** Take the accessible elements at the locus that are called in that cell
    type, and score how selectively they are called across all 275 subclasses.
-3. **Check they are real.** Ask whether each element has any basis for acetylation in any
+3. **Rank them.** Score each element by **target-versus-background chromatin accessibility**
+   (log2FC) read from the per-subclass bigWigs. This, not binary cCRE selectivity, is what
+   makes the rankings usable (10.5).
+4. **Check they are real.** Ask whether each element has any basis for acetylation in any
    tissue, as evidence that it is a functional regulatory element at all.
 
 ### 1.1 What this deliberately does not do
@@ -73,7 +80,7 @@ breakdown in 3.2.3.
 | Parameter | Type | Default | Notes |
 |---|---|---|---|
 | `gene` | string | required | MGI symbol |
-| `flank` | int | 100000 | bp each side of the gene body |
+| `flank` | int | 500000 | bp each side of the gene body |
 | `celltypes` | int | 3 | how many top cell types to target |
 | `max_candidates` | int | 10 | |
 
@@ -334,7 +341,9 @@ named explicitly and dropped from steps 2 and 3.
 
 ### Stage 2. Locus definition
 
-Resolve gene *X* to mm10 and take the gene body plus a flank, default 100 kb each side.
+Resolve gene *X* to mm10 and take the gene body plus a flank, **default 500 kb** each
+side. At 100 kb, six of the sixteen benchmark enhancers fall outside the window entirely and
+can never be found (10.5); the Allen screens searched ~500 kb around marker genes.
 
 **Gene resolution must be pinned to mm10 and to curated mouse tracks.** MyGene.info and
 current Ensembl return GRCm39 by default. For Pvalb that is chr15:78,075,314 against the mm10
@@ -359,10 +368,33 @@ Observed range at a typical locus is 2 to 275. An element called in 2 subclasses
 candidate; one called in 275 is a promoter or housekeeping element and is flagged
 **UBIQUITOUS** at the 90 percent threshold.
 
-Keep elements called in at least one target cell type. Rank by `n_subclasses` ascending, then
-by how many target cell types call it, then by acetylation support. Selectivity leads because
-the top cell types for a gene are frequently near-duplicates, so ranking on target coverage
-rewards broadly accessible elements.
+Keep elements called in at least one target cell type. **This is now a recall filter only.**
+The binary call set says whether an element is called in a subclass, not how strongly it is
+open there, and that distinction decides whether the tool works. See stage 3b.
+
+### Stage 3b. Quantitative accessibility — THE RANKING SIGNAL
+
+Superseded `n_subclasses` as the ranking key on 2026-10-21 after measurement (10.5).
+
+For the window, read signal from the per-subclass bigWigs over HTTP. Never download them:
+they exceed 100 GB and are range-queryable.
+
+```
+nbins      = window_length // 500
+target_sig = mean over target subclasses of values(chrom, ws, we, bins=nbins)
+bg_sig     = mean over N background subclasses sampled from the other 272 (N = 40, seeded)
+per element:
+  tg     = mean(target_sig[bins covering the element])
+  bg     = mean(bg_sig[  bins covering the element])
+  log2FC = log2((tg + 0.05) / (bg + 0.05))
+```
+
+**Rank by `log2FC` descending.** Validated true positives score 1.57 to 4.18, so treat ~1.5
+as the floor of interest. `n_subclasses` is retained as a reported column and a minor
+tiebreaker, and still drives the **UBIQUITOUS** flag.
+
+One windowed read per subclass, not one per element: 43 reads instead of hundreds. Reading
+per element is the obvious performance trap.
 
 ### Stage 4. Acetylation check
 
@@ -392,17 +424,19 @@ flowchart TD
     B2 -- no --> B3["report as uncoverable<br/>63 of 338 subclasses"]
     B2 -- yes --> C
 
-    A --> D["STAGE 2 - LIVE WEB<br/>resolve gene to mm10 via UCSC<br/>gene body +/- 100 kb"]
-    D --> C["STAGE 3 - LOCAL<br/>cCREs in window<br/>n_subclasses of 275 calling each<br/>keep those in a target cell type"]
+    A --> D["STAGE 2 - LIVE WEB<br/>resolve gene to mm10 via UCSC<br/>gene body +/- 500 kb"]
+    D --> C["STAGE 3 - LOCAL<br/>cCREs in window<br/>keep those called in a target<br/>cell type (recall filter only)"]
 
-    C --> E["STAGE 4 - LOCAL<br/>H3K27ac across 16 matched tissues<br/>any tissue counts<br/>reported, never a gate"]
+    C --> Q["STAGE 3b - RANGE-READ<br/>snATAC bigWigs, 275 subclasses<br/>log2FC target vs 40 background<br/><b>THIS RANKS</b>"]
+    Q --> E["STAGE 4 - LOCAL<br/>H3K27ac across 16 matched tissues<br/>any tissue counts<br/>reported, never a gate"]
 
-    E --> F["Rank: selectivity first,<br/>then target coverage,<br/>then acetylation support"]
+    E --> F["Rank by accessibility log2FC<br/>~1.5 is the floor of interest<br/>n_subclasses = tiebreak + UBIQUITOUS flag"]
     F --> G["STAGE 5 - LIVE WEB<br/>mm10 sequence from UCSC<br/>ranked candidates + FASTA"]
 
     style B fill:#fce8e6,stroke:#ea4335
     style C fill:#fce8e6,stroke:#ea4335
     style E fill:#fce8e6,stroke:#ea4335
+    style Q fill:#e8f0fe,stroke:#4285f4
     style D fill:#e8f0fe,stroke:#4285f4
     style G fill:#e8f0fe,stroke:#4285f4
     style B3 fill:#fef7e0,stroke:#f9ab00
@@ -575,10 +609,12 @@ anchor gene as input, and measure whether the known element is recovered.
 
 **Metric:** recall at 10, plus median rank of the known element.
 
-Benchmark set drawn from the Allen Genetic Tools Atlas, the 2025 Armamentarium collection, and
-earlier individually validated elements. Candidate anchors include the DLX family element used
-for GABAergic targeting, the cortical subclass elements from the Allen mouse-to-primate work,
-the Greenberg lab activity-dependent series, and a somatostatin interneuron element. **Exact
+**Assembled and run, 2026-10-21. Results in 10.5.** 18 mouse enhancers with mm10 coordinates
+from Table S1 of PMC11463465, frozen at `data/benchmark/allen_mouse_enhancers.tsv`; harness at
+`scripts/benchmark.py`. Current figures: validated cell type in the top 5 for 14/16, enhancer
+in-window 15/16, median rank 3, 8/11 recovered in the top ten.
+
+~~Benchmark set drawn from the Allen Genetic Tools Atlas... **Exact
 identifiers must be verified against the Genetic Tools Atlas during build rather than taken
 from this document.**
 
@@ -734,12 +770,98 @@ This also means the step is most informative in the other direction. An element 
 most of the 275 subclasses *and* acetylated in most tissues is almost certainly a promoter or
 housekeeping element, and that combination is a reliable way to recognise one.
 
+### 10.5 Benchmark against validated Allen enhancer AAVs, 2026-10-21
+
+The first real external test, and the one that changed the ranking signal.
+
+**Ground truth.** Table S1 of the striatal enhancer-AAV paper (PMC11463465) gives 18 mouse
+enhancers with mm10 coordinates, each validated in vivo and distributed via Addgene, each
+with a target cell type and a proximal gene. Frozen at
+`data/benchmark/allen_mouse_enhancers.tsv`. Their mouse enhancers were selected from the
+same CATlas atlas this tool indexes, so they are certainly present in the data: any failure
+to retrieve them is the pipeline's, not the atlas's.
+
+Fetch the supplement from Europe PMC, not PMC directly, which serves an HTML interstitial:
+
+```
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11463465/supplementaryFiles
+```
+
+**Result, and why the window changed.** At the original 100 kb flank, six of sixteen
+enhancers fell outside the search entirely. The Allen screens searched ~500 kb around marker
+genes; adopting that took in-window coverage from 10/16 to 15/16.
+
+| Metric | 100 kb window | 500 kb window |
+|---|---|---|
+| Validated cell type in top 5 | 14/16 | 14/16 |
+| Enhancer inside the window | 10/16 | 15/16 |
+| Recovered as a candidate at all | 8/16 | 13/16 |
+| Recovered in the top 10 | 3/16 | 0/16 |
+| Median rank when recovered | 14 | 33 |
+
+Widening found them and buried them. **Step 1 was never the problem**: the validated cell
+type lands in the top 5 for 14 of 16. The ranking was.
+
+**The fix.** Binary selectivity says only "called in this subclass or not", and the validated
+enhancers are selective by that measure, but so are dozens of others at the same locus.
+Ranking instead on target-versus-background accessibility, on identical candidate pools:
+
+| Ranking signal | Median rank of the true enhancer | Recovered in top 10 |
+|---|---|---|
+| Binary cCRE selectivity | 29 | 0 / 11 |
+| **Quantitative accessibility log2FC** | **3** | **8 / 11** |
+
+Per-enhancer reference at 500 kb, 5 target cell types, 40 background subclasses:
+
+```
+AiE0600m Nos1    rank 1   log2FC 3.86     AiE0779m Slc35d3 rank 1   3.05
+AiE0780m Pdyn    rank 7   log2FC 1.67     AiE0785m Adora2a rank 27  2.74
+AiE0782m Drd1    rank 3   log2FC 3.51     AiE0743m Tacr3   rank 2   2.13
+AiE0784m Adora2a rank 25  log2FC 2.81     AiE0868m Tacr1   rank 6   2.03
+AiE0869m Tacr1   rank 18  log2FC 1.57     AiE0873m Slc5a7  rank 1   3.50
+AiE1404m Chodl   rank 1   log2FC 4.18
+```
+
+Known step-1 failures rather than ranking failures: AiE0603m (Pou3f1) and AiE0769m (Pnp)
+rank their validated cell type 14th and 27th, so the wrong cell types are targeted and no
+matching element exists. AiE1426m (Nxph2) lies outside even a 500 kb window.
+
+**Caveat on scope.** These 18 enhancers come from one striatal paper and skew toward striatal
+and interneuron targets. A pipeline that hits these numbers is validated on that slice, not
+brainwide.
+
+### 10.6 Independent check against the Allen Institute's own ranker
+
+PeakRankR (AllenInstitute/PeakRankR, MIT) ranks peaks for exactly this purpose. Its
+`rank_by_specificity` was vendored unmodified into `vendor/pypeakranker/` and run on our 136
+Glp1r candidates. Only `rank.py` and `_utils.py` are needed; they import nothing but numpy
+and pandas. The rest of the package requires pyBigWig, which has no Windows build.
+
+| Spearman agreement, 136 candidates | 0.981 |
+|---|---|
+| Shared in the top ten | 8 / 10 |
+| Top two | identical |
+
+The two formulas differ in three ways and it barely changes the order: they include the
+target columns in the background mean, use a raw ratio rather than log2, and min-max
+normalise across the candidate set.
+
+**What this means.** Our ranking is a reproduction of their *specificity* component, arrived
+at independently. It is not a new signal. Their full composite additionally weights
+**sensitivity** (how few groups share the peak, which is our `n_subclasses`) and
+**magnitude** (absolute signal), as a weighted sum of all three min-max normalised. That
+composite lives in the R package, which needs R and bedtools, neither installed here.
+
+Adopting the three-term composite is the clearest remaining improvement, and it reconciles
+two signals this spec previously treated as rivals: v0.2 ranked on sensitivity alone, v0.3
+ranks on specificity alone, and Allen sums both plus magnitude.
+
 ---
 
 ## 11. Open items
 
-- Which Hi-C or TAD resource to use for window clipping, if any. The flank is currently a flat
-  100 kb and the report says so.
+- Which Hi-C or TAD resource to use for window clipping, if any. The flank is a flat 500 kb,
+  taken from the Allen screens rather than derived from contact data, and the report says so.
 - What to do when the top-ranked cell type is one of the 63 with no chromatin data. Current
   behaviour names it and continues with the next covered type. Needs a decision on whether to
   substitute silently, stop, or widen.
@@ -749,5 +871,14 @@ housekeeping element, and that combination is a reliable way to recognise one.
 - Whether acetylation support should be weighted at all, given a candidate whose only evidence
   is skeletal muscle is weaker for a brain vector than one supported in cortex. Currently all
   tissues count equally, per the "any tissue" rule.
-- The positive-control benchmark set still needs assembling from the Allen catalogue, which is
-  the gate for calling the pipeline validated.
+- ~~The positive-control benchmark set still needs assembling.~~ **Done 2026-10-21; see 10.5.**
+- **Adopt PeakRankR's three-term composite** (specificity + sensitivity + magnitude) in place
+  of specificity alone, and re-run the benchmark to see whether median rank improves on 3.
+  This is the clearest remaining improvement; see 10.6.
+- Background composition for the log2FC denominator. 40 random subclasses is arbitrary;
+  abundance-matched sampling, or all 272, may sharpen the contrast. Measure against 10.5.
+- ATAC track depth is unscreened. The 100-cell floor applies to the RNA side only, so a target
+  cell type can pass it and still have a thin accessibility track. Tracks are depth-normalised
+  (verified: mean coverage 0.066-0.082 across a 660-fold range in track size), so the risk is
+  variance rather than bias, but a shallow track can still produce an extreme log2FC from very
+  little evidence.
