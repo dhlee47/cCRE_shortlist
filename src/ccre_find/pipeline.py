@@ -15,10 +15,26 @@ import numpy as np
 from . import atac, locus
 
 EXPR = "data/expression/wmb10xv3_subclass_all.h5"
+
+# A subclass needs at least this many nuclei before its mean expression is trusted. Without the
+# floor, subclasses of 22 and 28 cells top the brainwide ranking for some genes on noise alone.
+# 17 of 334 subclasses fall below it; they are flagged as under-sampled, never silently dropped.
 MIN_CELLS = 100
-N_CHROM = 275             # subclasses with chromatin data
-FLANK = 500_000           # Allen screens searched ~500 kb; 100 kb misses 6/16
+
+# How many of the 338 transcriptomic subclasses have chromatin data at all. The missing 63 are
+# concentrated in hindbrain, which is why coverage is reported per region rather than assumed.
+N_CHROM = 275
+
+# Half-width of the search window around the gene body. Taken from the Allen enhancer screens:
+# narrowing it to 100 kb loses 6 of the 16 known enhancers, so the wider window is kept even
+# though it admits more candidates to rank.
+FLANK = 500_000
+
+# The shared coordinate universe of the CATlas cCRE calls: every element is one 500 bp bin.
 BIN = 500
+
+# Added to both sides of the accessibility ratio before taking log2, so an element with zero
+# background signal gives a large-but-finite fold change instead of infinity.
 PSEUDO = 0.05
 LFC_FLOOR = 1.5           # validated true positives scored 1.57-4.18
 TAU_WARN = 0.7
